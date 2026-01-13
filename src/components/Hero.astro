@@ -1,0 +1,63 @@
+---
+export interface Props {
+  title: string;
+  subtitle?: string;
+  backgroundImage: string;
+  showCTA?: boolean;
+  ctaText?: string;
+  ctaLink?: string;
+}
+
+const {
+  title,
+  subtitle,
+  backgroundImage,
+  showCTA = true,
+  ctaText = "Call us today at (662) 349-1999",
+  ctaLink = "tel:6623491999"
+} = Astro.props;
+---
+
+<section class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+  <!-- Background Image -->
+  <div class="absolute inset-0">
+    <img 
+      src={backgroundImage} 
+      alt={title}
+      class="w-full h-full object-cover"
+      loading="eager"
+    />
+    <div class="overlay"></div>
+  </div>
+  
+  <!-- Content -->
+  <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+    <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+      {title}
+    </h1>
+    
+    {subtitle && (
+      <p class="text-xl md:text-2xl mb-8 font-light max-w-3xl mx-auto leading-relaxed">
+        {subtitle}
+      </p>
+    )}
+    
+    {showCTA && (
+      <div class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center md:items-center">
+        <a href={ctaLink} class="btn-primary text-lg px-8 py-4">
+          {ctaText}
+        </a>
+        <a href="/patient-portal" class="btn-secondary text-lg px-8 py-4">
+          Patient Portal
+        </a>
+      </div>
+    )}
+  </div>
+  
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>

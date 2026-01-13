@@ -1,0 +1,165 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Patient Portal | Southaven Internal Medicine"
+  description="Access your medical records, test results, request prescription refills, and communicate with our providers through our secure patient portal."
+>
+  <Header />
+  
+  <Hero 
+    title="Patient Portal"
+    subtitle="Connect with your physician in a convenient and secure environment"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768282214/auto-site-builder/magdi-wassef-final/image_6.jpg"
+    ctaText="Access the Portal"
+    ctaLink="#portal-access"
+  />
+  
+  <!-- Portal Information Section -->
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Portal Access -->
+        <div class="text-center">
+          <div class="card p-8">
+            <img 
+              src="https://res.cloudinary.com/dil14r8je/image/upload/v1768282214/auto-site-builder/magdi-wassef-final/image_7.jpg" 
+              alt="Patient Portal Access"
+              class="w-full h-48 object-cover rounded-lg mb-6"
+              loading="lazy"
+            />
+            <h2 class="text-2xl font-bold text-primary-500 mb-4">Access Your Portal</h2>
+            <p class="text-gray-600 mb-6">
+              Click below to access your secure patient portal account
+            </p>
+            <a href="#" class="btn-primary" id="portal-access">
+              Click Here to Access the Portal
+            </a>
+          </div>
+        </div>
+        
+        <!-- Information -->
+        <div class="space-y-8">
+          <div>
+            <h2 class="text-3xl font-bold text-primary-500 mb-6">Welcome to the Patient Portal</h2>
+          </div>
+          
+          <!-- What is the patient portal? -->
+          <div>
+            <h3 class="text-xl font-semibold text-primary-500 mb-4">What is the patient portal?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              This forum allows you to connect with your physician in a convenient and secure environment. Upon enrolling in the portal, patients can access test results, request refills, and view health records online.
+            </p>
+          </div>
+          
+          <!-- How do I register? -->
+          <div>
+            <h3 class="text-xl font-semibold text-primary-500 mb-4">How do I register for the portal?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              To register for the portal, either give us a call and ask for us to send you an invite to your email, or you will be sent one automatically at your next office visit. Your invite will come to your email and have instructions to set up your account.
+            </p>
+          </div>
+          
+          <!-- What is Healow? -->
+          <div>
+            <h3 class="text-xl font-semibold text-primary-500 mb-4">What is Healow?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Healow is our mobile app that offers you all kinds of features through your portal account. Download the app and use our unique practice code to register your account. View your records, request refills, check in for appointments, and contact us all through the app. Your Healow login info is the same as your portal login info.
+            </p>
+          </div>
+          
+          <!-- Contact for questions -->
+          <div class="bg-gray-50 p-6 rounded-lg">
+            <p class="text-gray-700 font-medium">
+              Questions? Give us a call at <a href="tel:6623491999" class="text-accent-400 hover:text-accent-500">(662) 349-1999</a> or ask the medical assistant on your next visit!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Portal Features Section -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-custom">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-primary-500 mb-4">Portal Features</h2>
+        <p class="text-xl text-gray-600">Everything you need to manage your healthcare online</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Feature 1 -->
+        <div class="card p-6 text-center">
+          <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-primary-500 mb-2">Test Results</h3>
+          <p class="text-sm text-gray-600">Access your lab results and medical test reports</p>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="card p-6 text-center">
+          <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-primary-500 mb-2">Prescription Refills</h3>
+          <p class="text-sm text-gray-600">Request medication refills online</p>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="card p-6 text-center">
+          <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3a2 2 0 012-2h4a2 2 0 012 2v4m-6 4v10a2 2 0 002 2h4a2 2 0 002-2V11m-6 0h6"></path>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-primary-500 mb-2">Health Records</h3>
+          <p class="text-sm text-gray-600">View your complete medical history</p>
+        </div>
+        
+        <!-- Feature 4 -->
+        <div class="card p-6 text-center">
+          <div class="w-16 h-16 bg-accent-400 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-primary-500 mb-2">Secure Messaging</h3>
+          <p class="text-sm text-gray-600">Communicate directly with your providers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <section class="section-padding bg-white">
+    <div class="container-custom text-center">
+      <div class="max-w-2xl mx-auto">
+        <h2 class="text-3xl font-bold text-primary-500 mb-6">
+          Need Help with the Patient Portal?
+        </h2>
+        <p class="text-xl text-gray-600 mb-8">
+          Our staff is here to help you get connected and make the most of your patient portal access.
+        </p>
+        <div class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center">
+          <a href="tel:6623491999" class="btn-primary">
+            Call us at (662) 349-1999
+          </a>
+          <a href="/" class="btn-secondary">
+            Back to Home
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <Footer />
+</Layout>

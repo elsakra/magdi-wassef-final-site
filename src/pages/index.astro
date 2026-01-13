@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Services from '../components/Services.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Southaven Internal Medicine | Board Certified Physicians Since 1996"
+  description="Southaven Internal Medicine provides comprehensive internal medicine care with board-certified physicians Dr. Magdi Wassef and Dr. Mary Missak. Preventative medicine, health screenings, and personalized care since 1996."
+>
+  <Header />
+  
+  <Hero 
+    title="Southaven Internal Medicine"
+    subtitle="Dedicated to providing the highest level of care in a friendly and comfortable environment since 1996. Our board certified physicians focus on preventative medicine and helping you achieve optimal health."
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768282212/auto-site-builder/magdi-wassef-final/image_1.jpg"
+  />
+  
+  <About />
+  
+  <Services />
+  
+  <Contact />
+  
+  <Footer />
+</Layout>

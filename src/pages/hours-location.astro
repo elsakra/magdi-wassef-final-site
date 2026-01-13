@@ -1,0 +1,213 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Hours & Location | Southaven Internal Medicine"
+  description="Visit Southaven Internal Medicine at 7680 Airways Blvd, Southaven, MS. Office hours Monday-Friday with same-day appointments available. Call (662) 349-1999."
+>
+  <Header />
+  
+  <Hero 
+    title="Hours & Location"
+    subtitle="Conveniently located in Southaven with flexible scheduling options"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768282214/auto-site-builder/magdi-wassef-final/image_9.jpg"
+    ctaText="Call (662) 349-1999"
+    ctaLink="tel:6623491999"
+  />
+  
+  <!-- Hours Section -->
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Regular Hours -->
+        <div>
+          <h2 class="text-3xl font-bold text-primary-500 mb-8">Regular Clinic Hours</h2>
+          <div class="space-y-6">
+            <div class="flex justify-between items-center py-4 border-b border-gray-200">
+              <span class="font-semibold text-lg">Monday & Wednesday</span>
+              <span class="text-lg text-accent-400 font-medium">7:00 AM - 5:00 PM</span>
+            </div>
+            <div class="flex justify-between items-center py-4 border-b border-gray-200">
+              <span class="font-semibold text-lg">Tuesday & Thursday</span>
+              <span class="text-lg text-accent-400 font-medium">8:00 AM - 5:00 PM</span>
+            </div>
+            <div class="flex justify-between items-center py-4 border-b border-gray-200">
+              <span class="font-semibold text-lg">Friday</span>
+              <span class="text-lg text-accent-400 font-medium">7:00 AM - 11:00 AM</span>
+            </div>
+            <div class="flex justify-between items-center py-4">
+              <span class="font-semibold text-lg">Saturday & Sunday</span>
+              <span class="text-lg text-gray-500">Closed</span>
+            </div>
+          </div>
+          
+          <div class="mt-8 p-6 bg-accent-50 rounded-lg border border-accent-200">
+            <div class="flex items-center mb-3">
+              <svg class="w-6 h-6 text-accent-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <h3 class="font-semibold text-accent-600">Same Day Appointments</h3>
+            </div>
+            <p class="text-accent-700">
+              We have <strong>15 appointments</strong> open access for same day appointments
+            </p>
+          </div>
+        </div>
+        
+        <!-- Holiday Hours -->
+        <div>
+          <h2 class="text-3xl font-bold text-primary-500 mb-8">Holiday Hours</h2>
+          <div class="space-y-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Closed on</h3>
+            <div class="grid grid-cols-1 gap-3">
+              <div class="flex items-center py-3 px-4 bg-gray-50 rounded-lg">
+                <svg class="w-5 h-5 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+                <span>Memorial Day</span>
+              </div>
+              <div class="flex items-center py-3 px-4 bg-gray-50 rounded-lg">
+                <svg class="w-5 h-5 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+                <span>July 4th</span>
+              </div>
+              <div class="flex items-center py-3 px-4 bg-gray-50 rounded-lg">
+                <svg class="w-5 h-5 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+                <span>Labor Day</span>
+              </div>
+              <div class="flex items-center py-3 px-4 bg-gray-50 rounded-lg">
+                <svg class="w-5 h-5 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+                <span>Thanksgiving Day</span>
+              </div>
+              <div class="flex items-center py-3 px-4 bg-gray-50 rounded-lg">
+                <svg class="w-5 h-5 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+                <span>Christmas Day</span>
+              </div>
+              <div class="flex items-center py-3 px-4 bg-gray-50 rounded-lg">
+                <svg class="w-5 h-5 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+                <span>New Year's Day</span>
+              </div>
+            </div>
+            
+            <div class="mt-6 p-4 bg-green-50 rounded-lg border border-green-200">
+              <div class="flex items-center">
+                <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <p class="text-green-700 font-medium">
+                  We are open all other holidays
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Location Section -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-custom">
+      <h2 class="text-3xl font-bold text-primary-500 text-center mb-12">Location/Directions</h2>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Address Info -->
+        <div>
+          <div class="mb-8">
+            <h3 class="text-2xl font-semibold text-primary-500 mb-4">Our Address</h3>
+            <div class="flex items-start">
+              <img src="https://res.cloudinary.com/dil14r8je/image/upload/v1768282212/auto-site-builder/magdi-wassef-final/image_4.png" alt="Location" class="w-6 h-7 mr-4 mt-1">
+              <div>
+                <p class="text-xl font-medium text-gray-800">7680 Airways Blvd.</p>
+                <p class="text-xl text-gray-600">Southaven, MS 38671</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="space-y-6">
+            <div class="p-6 bg-white rounded-lg shadow-sm border border-gray-100">
+              <h4 class="font-semibold text-primary-500 mb-2">Important Note:</h4>
+              <p class="text-gray-700">Our office is located <strong>below the children's clinic</strong></p>
+            </div>
+            
+            <div class="p-6 bg-white rounded-lg shadow-sm border border-gray-100">
+              <h4 class="font-semibold text-primary-500 mb-2">Contact Information:</h4>
+              <div class="space-y-2">
+                <p class="flex items-center">
+                  <img src="https://res.cloudinary.com/dil14r8je/image/upload/v1768282212/auto-site-builder/magdi-wassef-final/image_2.png" alt="Phone" class="w-4 h-4 mr-3">
+                  Phone: <a href="tel:6623491999" class="text-accent-400 hover:text-accent-500 ml-2">(662) 349-1999</a>
+                </p>
+                <p class="flex items-center">
+                  <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"></path>
+                  </svg>
+                  Fax: (662) 349-9734
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Map and Direction Images -->
+        <div class="space-y-6">
+          <div class="card overflow-hidden">
+            <img 
+              src="https://res.cloudinary.com/dil14r8je/image/upload/v1768282214/auto-site-builder/magdi-wassef-final/image_8.jpg" 
+              alt="Map showing location of Southaven Internal Medicine"
+              class="w-full h-64 object-cover"
+              loading="lazy"
+            />
+          </div>
+          
+          <div class="card overflow-hidden">
+            <img 
+              src="https://res.cloudinary.com/dil14r8je/image/upload/v1768282214/auto-site-builder/magdi-wassef-final/image_9.jpg" 
+              alt="Office building entrance - turn in here"
+              class="w-full h-64 object-cover"
+              loading="lazy"
+            />
+            <div class="p-4">
+              <p class="text-sm font-medium text-gray-700">Turn in here</p>
+              <p class="text-xs text-gray-600">Our office is below the children's clinic</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="section-padding bg-primary-500 text-white">
+    <div class="container-custom text-center">
+      <h2 class="text-3xl font-bold mb-6">
+        Ready to Schedule Your Appointment?
+      </h2>
+      <p class="text-xl mb-8 max-w-2xl mx-auto">
+        Call us today to schedule your visit or to learn more about our same-day appointment availability.
+      </p>
+      <div class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center">
+        <a href="tel:6623491999" class="btn-primary">
+          Call (662) 349-1999
+        </a>
+        <a href="/patient-portal" class="bg-white text-primary-500 hover:bg-gray-100 font-semibold py-3 px-6 rounded-lg transition-colors duration-200 inline-block">
+          Patient Portal
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <Footer />
+</Layout>

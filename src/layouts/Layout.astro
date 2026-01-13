@@ -1,0 +1,113 @@
+---
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+}
+
+const {
+  title,
+  description = "Southaven Internal Medicine has been committed to providing the highest level of care in a friendly and comfortable environment since 1996. Board certified physicians Dr. Magdi Wassef and Dr. Mary Missak focus on preventative medicine and health screenings.",
+  image = "/og-image.jpg"
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href={canonicalURL} />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(image, Astro.url)} />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonicalURL} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={new URL(image, Astro.url)} />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    
+    <!-- Local Business Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalOrganization",
+      "name": "Southaven Internal Medicine",
+      "description": "Board certified internal medicine practice providing comprehensive healthcare services since 1996.",
+      "url": "https://southaveninternalmedicine.com",
+      "telephone": "+16623491999",
+      "faxNumber": "+16623499734",
+      "email": "info@southaveninternalmedicine.com",
+      "foundingDate": "1996",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7680 Airways Blvd",
+        "addressLocality": "Southaven",
+        "addressRegion": "MS",
+        "postalCode": "38671",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "34.9889",
+        "longitude": "-90.0126"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday"],
+          "opens": "07:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Thursday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "07:00",
+          "closes": "11:00"
+        }
+      ],
+      "physician": [
+        {
+          "@type": "Physician",
+          "name": "Dr. Magdi Wassef",
+          "medicalSpecialty": "Internal Medicine"
+        },
+        {
+          "@type": "Physician",
+          "name": "Dr. Mary Missak",
+          "medicalSpecialty": "Internal Medicine"
+        }
+      ]
+    }
+    </script>
+    
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
